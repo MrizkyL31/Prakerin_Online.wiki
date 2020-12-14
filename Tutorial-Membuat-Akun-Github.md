@@ -1,5 +1,7 @@
 Welcome to the Prakerin_Online wiki!
 
+![](https://1.bp.blogspot.com/-djksNftdtNQ/XX4rLyJWbVI/AAAAAAAAEpo/KaoPVtN0oyYEECTY5_UYtmpjkPay_cX6ACLcBGAsYHQ/s1600/hub.PNG)
+
 GitHub adalah situs jejaring sosial yang banyak digunakan oleh software developer atau programmer untuk menyimpan project - project opensource mereka, dimana project tersebut dapat dikembangkan oleh programmer lain sebagai team maupun per-individu. Saat kita melakukan perubahan pada project kita dan di upload ulang (push) ke repository maka project yang lama masih disimpan dan tidak akan hilang, jadi akan memudahkan kita bila kita ingin melihat, menganaslisa atau mendownload versi sebelumnya.
 
 Berikut alasan mengapa kita perlu mempunyai akun GitHub :
