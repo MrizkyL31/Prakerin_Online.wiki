@@ -1,11 +1,5 @@
 Welcome to the Prakerin_Online wiki!
 
-Nama: Muhammad Rizky Libertian
-Kelas: XI TKJ A
-Kejuruan: TKJ
-No:26
-
-
 Pengetahuan Umum Subnetting
 
 Apa Itu IP Address?IP Merupakan Singkatan Dari Internet Protocol(Protocol Internet),Dan Address Merupakan Bahasa Inggris Dari Alamat.
@@ -21,35 +15,35 @@ IP Address Kalian "Bertengger".
 
 
 SOAL:
-1).192.168.3.5/25
-2).192.168.5.2/26
-3).192.168.50.2/27
-4).192.168.4.1/25
-5).192.168.6.2/30
-6).192.168.10.1/26
-7).192.168.20.1/28
-8).192.168.10.1/29
-9).192.168.4.1/25
-10).192.168.15.1/29
+* 192.168.3.5/25
+* 192.168.5.2/26
+* 192.168.50.2/27
+* 192.168.4.1/25
+* 192.168.6.2/30
+* 192.168.10.1/26
+* 192.168.20.1/28
+* 192.168.10.1/29
+* 192.168.4.1/25
+* 192.168.15.1/29
 
 Ditanya:
-Host Total:
-Network:
-Broadcast:
-Host Min:
-Host Max:
-Host Terpakai:
-Subnet Mask:
+* Host Total:
+* Network:
+* Broadcast:
+* Host Min:
+* Host Max:
+* Host Terpakai:
+* Subnet Mask:
 
 Jawab & Cara:
-1).192.168.3.5/25
-Host Total:128
-Host Terpakai:126
-Network:192.168.3.0
-Broadcast:192.168.3.127
-Host Min:192.168.3.1
-Host Max:192.168.3.126
-Subnet Mask:255.255.255.128
+1. 192.168.3.5/25
+* Host Total:128
+* Host Terpakai:126
+* Network:192.168.3.0
+* Broadcast:192.168.3.127
+* Host Min:192.168.3.1
+* Host Max:192.168.3.126
+* Subnet Mask:255.255.255.128
 
 Cara:
  1). Metode Jari( Maaf Gak Pake Gambar)
@@ -67,17 +61,18 @@ Subnetnya Ialah 255.255.255.128, Dan Total Host Nya Ialah 128, Dan Broadcast Nya
 Host Min?Sudah Jelas Ya Kalo Host Min Selalu Di 1(192.168.3.1)
 Host Max?ialah 192.168.3.126,(Knp 126?Klo Menurut Saya Dikurang 1 Dari Host Brodcast.)
 
- 2). Cara Cepat
-Subnet Mask: 192.168.3.5/25 (32-25=7 Jadi 2^7=128 Host).
+Cara Cepat
+Subnet Mask: 
+* 192.168.3.5/25 (32-25=7 Jadi 2^7=128 Host).
 
-2).192.168.5.2/26
-Host Total:64
-Host Terpakai:62
-Netwrok:192.168.5.0
-Broadcast:192.168.5.63
-Host Min:192.168.5.1
-Host Max:192.168.5.62
-Subnet Mask:255.255.255.192
+2. 192.168.5.2/26
+* Host Total:64
+* Host Terpakai:62
+* Netwrok:192.168.5.0
+* Broadcast:192.168.5.63
+* Host Min:192.168.5.1
+* Host Max:192.168.5.62
+* Subnet Mask:255.255.255.192
 
 Cara:
  1). Metode Jari( Maaf Gak Pake Gambar)
@@ -95,14 +90,14 @@ Dan Subnetnya Ialah 255.255.255.192(128+64=192), Dan Host Nya Ialah 64 Dan Broad
 Host Min?Sudah Jelas Selalu 1 (192.168.5.1)
 Host Maxt?Ialah 192.168.5.62(Knp 62?Karena Dikurang 1 Dari Host Broadcast).
 
-3).192.168.50.2/27
-Host Total:32
-Host Terpakai:30
-Network:192.168.50.0
-Broadcast:192.168.50.31
-Host Min:192.168.50.1
-Host Max:192.168.50.30
-SubnetMask:255.255.255.224
+3. 192.168.50.2/27
+* Host Total:32
+* Host Terpakai:30
+* Network:192.168.50.0
+* Broadcast:192.168.50.31
+* Host Min:192.168.50.1
+* Host Max:192.168.50.30
+* SubnetMask:255.255.255.224
 
 Cara:
  1). Metode Jari( Maaf Gak Pake Gambar)
@@ -120,26 +115,26 @@ Dan Subnetnya Ialah 255.255.255.224(128+64+32=224), Dan Host Nya Ialah 31 Dna Br
 Dan Host Min? Selalu 1 Yaitu 192.168.50.1
 Host Max?Ialah 192.168.50.30.
 
-4).192.168.4.1/25
-Host Total:128
-Network:192.168.4.0
-Broadcast:192.168.4.127
-Host Min:192.168.4.1
-Host Max:192.168.4.126
-Host Terpakai:126
-Subnet Mask:255.255.255.128
+4. 192.168.4.1/25
+* Host Total:128
+* Network:192.168.4.0
+* Broadcast:192.168.4.127
+* Host Min:192.168.4.1
+* Host Max:192.168.4.126
+* Host Terpakai:126
+* Subnet Mask:255.255.255.128
 
 Cara:
 192.168.4.1/25(32-25=7 Jadi 2^7=128)
 
-5).192.168.6.2/30
-Host Total:4
-Network:192.168.6.0
-Broadcast:192.168.6.3
-Host Min:192.168.6.1
-Host Max:192.168.6.2
-Host Terpakai:2
-Subnet Mask:255.255.255.252
+5. 192.168.6.2/30
+* Host Total:4
+* Network:192.168.6.0
+* Broadcast:192.168.6.3
+* Host Min:192.168.6.1
+* Host Max:192.168.6.2
+* Host Terpakai:2
+* Subnet Mask:255.255.255.252
 
 Cara:
 Mencari Host: 192.168.6.2/30 (32-30=2 Jadi 2^2=4 Jadi Host Total 4).
@@ -155,14 +150,14 @@ Metode Jari( Maaf Gak Pake Gambar)
 
 Mencari Subnet Mask: 192.168.6.2/30 (Bisa Dilihat /30 Berada Di 2 Jari Dari Kiri Jari Kanan, Jadi Subnetnya Ialah Dihitung Dari Kiri Yaitu 128+64+32+16+8+4=252).
 
-6).192.168.10.1/26
-Host Total:64
-Network:192.168.10.0
-Broadcast:192.168.10.63
-Host Min:192.168.10.1
-Host Max:192.168.10.62
-Host Terpakai:62
-Subnet Mask:255.255.255.192
+6. 192.168.10.1/26
+* Host Total:64
+* Network:192.168.10.0
+* Broadcast:192.168.10.63
+* Host Min:192.168.10.1
+* Host Max:192.168.10.62
+* Host Terpakai:62
+* Subnet Mask:255.255.255.192
 
 Cara:
 Mencari Host: 192.168.10.1/26 (32-26=6 Jadi 2^6=64 Jadi Host Total 64).
@@ -178,14 +173,14 @@ Metode Jari( Maaf Gak Pake Gambar)
 
 Mencari Subnetmask: 192.168.10.1/26 (Bisa Dilihat /26 Berada Di 2 Jari Dari Kiri Jari Kiri, Jadi Subnet Nya Ialah Dihitung Dari Kiri Yaitu 128+64=192)
 
-7).192.168.20.1/28
-Host Total:16
-Network:192.168.20.0
-Broadcast:192.168.20.15
-Host Min:192.168.20.1
-Host Max:192.168.20.14
-Host Terpakai:14
-Subnet Mask:255.255.255.240
+7. 192.168.20.1/28
+* Host Total:16
+* Network:192.168.20.0
+* Broadcast:192.168.20.15
+* Host Min:192.168.20.1
+* Host Max:192.168.20.14
+* Host Terpakai:14
+* Subnet Mask:255.255.255.240
 
 Cara:
 Mencari Host: 192.168.20.1/28 (32-28=4 Jadi 2^4=16 Jadi Host Total 16).
@@ -201,14 +196,14 @@ Metode Jari( Maaf Gak Pake Gambar)
 
 Mencari Subnetmask: 192.168.20.1/28 (Bisa Dilihat /28 Berada Di 1 Jari Dari Kanan Jari Kiri, jadi Dihitung Dari Kiri Yaitu:128+64+32+16=240)
 
-8).192.168.10.1/29
-Host Total:8
-Network:192.168.10.0
-Broadcast:192.168.10.7
-Host Min:192.168.10.1
-Host Max:192.168.10.6
-Host Terpakai:6
-Subnet Mask:255.255.255.248
+8. 192.168.10.1/29
+* Host Total:8
+* Network:192.168.10.0
+* Broadcast:192.168.10.7
+* Host Min:192.168.10.1
+* Host Max:192.168.10.6
+* Host Terpakai:6
+* Subnet Mask:255.255.255.248
 
 Cara:
 Mencari Host:192.168.10.1/29 (32-29=3 Jadi 2^3=8 Jadi Host Total 8).
@@ -224,14 +219,14 @@ Metode Jari( Maaf Gak Pake Gambar)
 
 Mencari Subnetmask:192.168.10.1/29 (Bisa Dilihat /29 Berada Di 1 Jari Dari Kiri Jari Kanan, Jadi Dihitng Dari Kiri Yaitu: 128+64+32+16+8=248)
 
-9).192.168.4.1/25
-Host Total:128
-Network:192.168.4.0
-Broadcast:192.168.4.127
-Host Min:192.168.4.1
-Host Max:192.168.4.126
-Host Terpakai:126
-Subnet Mask:255.255.255.128
+9. 192.168.4.1/25
+* Host Total:128
+* Network:192.168.4.0
+* Broadcast:192.168.4.127
+* Host Min:192.168.4.1
+* Host Max:192.168.4.126
+* Host Terpakai:126
+* Subnet Mask:255.255.255.128
 
 Cara:
 Mencari Host:192.168.4.1/25 (32-25=7 Jadi 2^7=128 Jadi Host Total 128).
@@ -247,14 +242,14 @@ Metode Jari( Maaf Gak Pake Gambar)
 
 Mencari Subnetmask:192.168.4.1/25 (Bisa Dilihat /25 Berada 1 jari dari kiri dari kiri, Jadi Subnet Nya 128).
 
-10).192.168.15.1/29
-Host Total:8
-Network:192.168.15.0
-Broadcast:192.168.15.7
-Host Min:192.168.15.1
-Host Max:192.168.15.6
-Host Terpakai:6
-Subnet Mask:255.255.255.248
+10. 192.168.15.1/29
+* Host Total:8
+* Network:192.168.15.0
+* Broadcast:192.168.15.7
+* Host Min:192.168.15.1
+* Host Max:192.168.15.6
+* Host Terpakai:6
+* Subnet Mask:255.255.255.248
 
 Cara
 Mencari Host:192.168.15.1/29 (32-29=3 Jadi 2^3=8 Jadi Host Total 8).
