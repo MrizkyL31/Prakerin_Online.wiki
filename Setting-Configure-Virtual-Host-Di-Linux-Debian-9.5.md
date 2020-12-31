@@ -88,3 +88,47 @@ cp 000-default.conf namafile
 
 ![](https://1.bp.blogspot.com/-hjGPgPTF6rY/X-2RmXFXBBI/AAAAAAAABjo/Ez2vFTucGYQhO_s_cWPvZ1U0ZMcq4wlrwCLcBGAsYHQ/s616/14.png)
 
+16).Setelah mengecek ip address barulah kita masuk ke file yang di copy tadi dengan Command/Perintah "nano namafile".
+
+Ok kita sudah masuk dan melakukan apa yang seperti saya buat dan meng-savenya, untuk sebelah kiri port 80 masukkan yang didapat dari "ifconfig" tadi enp0s3.
+
+![](https://1.bp.blogspot.com/-9s5TFneXP_A/X-2R075d5FI/AAAAAAAABjw/9v4gws3eTtIAPZcyagvG5WVWXmccgRzIgCLcBGAsYHQ/s644/15.png)
+
+17).Sebelum "a2ensite" saya ingin melihat terlebih dahulu apakah port 80 sudah berjalan atau belum dengan Command/Perintah ;
+
+netstat -tlpn
+
+![](https://1.bp.blogspot.com/-2r_kjA090Gc/X-2SWkT8MeI/AAAAAAAABj8/nXnP0VadHf0GTJbiULGiwBWEq7gKlQ3QgCLcBGAsYHQ/s643/16.png)
+
+18).Ok, selanjutnya masukkan Command/Perintah
+
+a2ensite namafile.conf
+
+![](https://1.bp.blogspot.com/-aZWHQhSCZas/X-2TjkLiGZI/AAAAAAAABkY/5LRTtq7wAOAHkshq_CvwvZAjo1pqvQS5ACLcBGAsYHQ/s568/17.png)
+
+19).Selanjutnya memasukkan ip address dan nama domainnya seperti yang saya buat dengan Command/Perintah
+
+nano /etc/hosts
+
+![](https://1.bp.blogspot.com/-5owCYUm3qD4/X-2TteOtxTI/AAAAAAAABkc/WwcvHGXRmgcm7MbV9sqlP6DtoMNe_-1cgCLcBGAsYHQ/s646/18.png)
+
+20).Lalu muat ulang apache2 dengan Command/Perintah : "systemctl reload apache2"
+(maaf tidak ter screenshoot)
+
+PENGETESAN DENGAN LINUX
+
+1).Masuklah kedalam lynx kalian dengan Command/Perintah 
+
+lynx namadomain
+
+![](https://1.bp.blogspot.com/-LAMvhYV9ciU/X-2UZ2n-YJI/AAAAAAAABkw/-rGQVvFiBdoDjDBQLRG5ZsziGE1LU84vQCLcBGAsYHQ/s486/19.png)
+
+Untuk keluar tekan "q" lalu "y"
+
+![](https://1.bp.blogspot.com/-fBplFOlA13U/X-2XM62tKPI/AAAAAAAABlA/wodOqURqvzIFRDggCMXY4iOVp3Afx96oACLcBGAsYHQ/s643/20.png)
+
+PENGETESAN DENGAN IP Address
+
+1). Ke Browser dan masukkan ip address yang digunakan untuk domain name tadi :
+
+![](https://1.bp.blogspot.com/-R3QYYC4qz4s/X-2XkIOCgrI/AAAAAAAABlI/2--gjdp_pE0eOE8cA5wIO5a4L8ZwOyylwCLcBGAsYHQ/s790/21.png)
