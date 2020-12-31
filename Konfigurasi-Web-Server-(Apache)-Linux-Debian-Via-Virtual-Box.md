@@ -1,6 +1,6 @@
 ![](https://lh3.googleusercontent.com/-j-dvAoNZp4k/X-2GlaEiWVI/AAAAAAAABhk/B5hayluq-9QomoFQ10RhFeWtp9OX19C4ACLcBGAsYHQ/image.png)
 
-Hai Hoo Sobat Catatan Tugas Kembali Lagi Dengan Saya MRizkyL, Di Pembahasan Kali Ini Kita Akan Menjelaskan Konfigurasi Web Server (Apache) Linux Debian Via Virtual Box.
+Hai Hoo Kembali Lagi Dengan Saya MRizkyL, Di Pembahasan Kali Ini Kita Akan Menjelaskan Konfigurasi Web Server (Apache) Linux Debian Via Virtual Box.
 
 Sebelum Itu Apa Kalian Tau Apa Itu Web Server? Jika Belum, Baca Penjelasan Dibawah Ini.
 
