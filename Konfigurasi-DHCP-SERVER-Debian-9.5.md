@@ -82,7 +82,7 @@ Windows10
 
 ****Menggunakan Nomer ABSEN****
 
-Oke Disini Saya Akan Membuat IP Client Dengan Menggunakan Nomer Absen, Oke Langsung Saya Lets Go...
+Oke Disini Saya Akan Membuat IP Client Dengan Menggunakan Nomer Absen, Oke Langsung Saja Lets Go...
 
 15. Oke Dsini Kita Ketik "ifconfig" Untuk Mengecek IP Address/IP Server Yang Ingin Digunakan
 
