@@ -45,7 +45,7 @@ Oke Langsung Saja Kita Praktekan.
 
 ![](https://1.bp.blogspot.com/-fzqhJPKHJvY/X-1_VyNjbEI/AAAAAAAABfk/8SVwP7Xcky4n7ceRiELnnHjrL5F_TgzcQCLcBGAsYHQ/s725/capture_20201231143524.png)
 
-5). Selanjutnya Instalasi Packet Apache Dengan Perintah "apt-get install apache2 -y"
+5). Oke Kiat Instalasi Packet Apache Terlebih Dahulu Dengan Perintah "apt-get install apache2 -y"
 
 ![](https://1.bp.blogspot.com/-F1bzI6aarLo/X-1_ymdtmFI/AAAAAAAABfw/Fm5CLacJvM8dSwA2MXgihuINuYNq4Du_QCLcBGAsYHQ/s716/1.png)
 
