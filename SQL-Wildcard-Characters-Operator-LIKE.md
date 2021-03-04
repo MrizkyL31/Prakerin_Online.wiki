@@ -8,21 +8,6 @@ Karakter wildcard digunakan untuk menggantikan satu atau lebih karakter dalam se
 
 Karakter wildcard digunakan dengan operator SQL LIKE . Operator LIKE digunakan dalam klausa WHERE untuk mencari pola tertentu dalam kolom.
 
-SEARCE THIS BLOG
-Home / Unlabelled / SQL Wildcard Characters Operator LIKE
-SQL Wildcard Characters Operator LIKE
-by MRizkyL on Maret 03, 2021
- 
-
-Assalamualaikum Wr.Wb
-
-Kembali Lagi Dengan Saya MRizkyL, Dipembahasan Kali Ini Kita Akan Membahas SQL Wildcard Character, Kalian Tau Apa Itu SQL Wildcard?, Jika Belum Mari Kita Bahas Sama-Sama.
-
-Karakter wildcard digunakan untuk menggantikan satu atau lebih karakter dalam sebuah string.
-
-Karakter wildcard digunakan dengan operator SQL LIKE . Operator LIKE digunakan dalam klausa WHERE untuk mencari pola tertentu dalam kolom.
-
-
 
 Oke Langusng Saja Kita Praktekan;
 
@@ -43,7 +28,7 @@ Oke Langusng Saja Kita Praktekan;
 
 ![](https://1.bp.blogspot.com/-rdqCBqye8GU/YD9KCClh3ZI/AAAAAAAACKw/bl3A71POAFsuVmPIxOS0IUvmzIPUpwxsACLcBGAsYHQ/s932/capture_20210301203347.png)
 
-5). Oke Disini Saya  Akan Mencoba Operator LIKE Symbol "%" Didepan Huruf Yang Artinya Menemukan nilai apa pun yang diakhiri dengan "B"
+5). Oke Disini Saya  Akan Mencoba Operator LIKE Symbol "%" Didepan Huruf Yang Artinya Menemukan nilai apa pun yang diakhiri dengan "2"
 
 ![](https://1.bp.blogspot.com/-9Xn4L03G9r0/YD9MG3imxtI/AAAAAAAACLE/ZcpCPhXHPecETdkOq0rW87lukDec3UfsACLcBGAsYHQ/s946/capture_20210301203356.png)
 
