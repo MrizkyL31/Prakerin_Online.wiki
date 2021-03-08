@@ -37,7 +37,7 @@ Bila menggunakan perintah sql maka perlu ketelitian agar tidak ada yang salah. B
 
 Penjelasan:
 
-Pada syntak diatas saya membuat tabel dengan nama mahasiswa pada database akademik. Struktur dari tabel mahasiswa yaitu terdapat 5 fields:
+Pada syntak diatas saya membuat tabel dengan nama pelanggan pada database apotek. Struktur dari tabel mahasiswa yaitu terdapat 5 fields:
 
 Id_Pelanggan
 
